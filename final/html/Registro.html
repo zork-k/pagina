@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/registro.css">
+    <script type="module" src="../js/registro.js"></script>
+
+    
+</head>
+<body>
+    
+    <div class="logo-container">
+        <img src="../img/Level-Up.png" alt="Logo" class="logo-img">
+    </div>
+
+    <form id="registroForm">
+        <h2 class="form-title">REGISTRO DE USUARIO</h2>
+        
+        <div class="input-container">
+            <i class="fa-solid fa-user"></i>
+            <input type="text" id="username" name="username" required class="input" placeholder="Nombre" />
+            <div class="error-message" id="username-error"></div>
+            <div class="success-message" id="username-success"></div>
+        </div>
+        
+        <div class="input-container">
+            <i class="fa-solid fa-user"></i>
+            <input type="text" id="apellido" name="apellido" required class="input" placeholder="Apellido" />
+            <div class="error-message" id="apellido-error"></div>
+            <div class="success-message" id="apellido-success"></div>
+        </div>
+        
+        <div class="input-container">
+            <i class="fa-solid fa-envelope"></i>
+            <input type="email" id="email" name="email" required class="input" placeholder="Correo" />
+            <div class="error-message" id="email-error"></div>
+            <div class="success-message" id="email-success"></div>
+        </div>
+        
+        <div class="input-container">
+            <i class="fa-solid fa-calendar"></i>
+            <input type="date" id="fechaNacimiento" name="fechaNacimiento" required class="input" />
+            <div class="error-message" id="fecha-error"></div>
+            <div class="success-message" id="fecha-success"></div>
+        </div>
+        
+        <div class="input-container">
+            <i class="fa-solid fa-lock"></i>
+            <input type="password" id="password" name="password" required class="input" placeholder="Contraseña" />
+            <div class="error-message" id="password-error"></div>
+            <div class="success-message" id="password-success"></div>
+        </div>
+        
+        <div class="input-container">
+            <i class="fa-solid fa-lock"></i>
+            <input type="password" id="confirm-password" name="confirm-password" required class="input" placeholder="Confirmar Contraseña" />
+            <div class="error-message" id="confirm-password-error"></div>
+            <div class="success-message" id="confirm-password-success"></div>
+        </div>
+        
+        <button type="submit" class="submit-btn">Registrarse</button>
+    </form>
+
+    <!-- Modal para verificación de edad -->
+    <div id="ageModal" class="modal">
+        <div class="modal-content">
+            <h3>Verificación de Edad</h3>
+            <p>Detectamos que eres menor de edad. ¿Tienes permiso de tus padres para registrarte?</p>
+            <button class="btn-yes" onclick="permitirRegistro()">Sí, tengo permiso</button>
+            <button class="btn-no" onclick="denegarRegistro()">No, cancelar</button>
+        </div>
+    </div>
+
+    
+</body>
+</html>

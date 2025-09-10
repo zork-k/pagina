@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background: linear-gradient(to bottom, #000000, #257212);
+    font-family: Arial, sans-serif;
+    color: rgba(10, 10, 10, 0.836);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+form {
+    background-color: rgb(255, 253, 253);
+    padding: 80px 40px;  /* Ajuste del padding para un espacio más equilibrado */
+    border-radius: 15px;
+    width: 450px;
+    box-shadow: 0 0 15px rgba(134, 93, 93, 0.5);
+    display: flex;
+    flex-direction: column;
+    border: 3px solid #39ff14; /* Borde verde neón/brillante */
+    box-shadow: 
+        0 0 8px #4cca36,
+        0 0 15px #4cca36,
+        0 0 30px #4cca36,
+        0 0 40px #4cca36;
+}
+
+.input-container {
+    position: relative;
+    margin-top: 20px;
+}
+
+.logo-container {
+    position: relative;
+    text-align: center;
+}
+
+.logo-img {
+    width: 150px;  /* Ajusta el tamaño */
+    height: 150px; /* Ajusta el tamaño */
+    border-radius: 50%;
+    object-fit: cover;
+    position: absolute; /* Mueve solo la imagen sin afectar el flujo */
+    top: -40px;  /* Ajusta este valor para mover la imagen hacia abajo */
+    left: 50%; /* Centra la imagen horizontalmente */
+    transform: translateX(-50%); /* Asegura que quede perfectamente centrada */
+}
+
+.input {
+    width: 100%;
+    padding: 10px 10px 10px 40px; 
+    font-size: 20px;
+    background-color: #377528ef;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    outline: none;
+    box-sizing: border-box;
+    transition: background-color 0.3s ease;
+}
+
+.input::placeholder {
+    color: #d7e1cd;
+}
+
+.input:focus {
+    background-color: #2a591f;
+}
+
+.label {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #257212;
+}
+
+.input-container i {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #ffffffef; 
+    font-size: 22px;
+    pointer-events: none;
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.logo-container i {
+    font-size: 80px;
+    color: rgb(90, 201, 67);
+    position: relative;
+    top: 40px; 
+}
+
+.form-title {
+    margin: 0 0 60px 0;          
+    margin-top: 30px;   /* Ajusté el valor para mover el texto hacia abajo */
+    text-align: center;           
+    font-family: "Permanent Marker", cursive;
+    font-size: 32px;              
+    color: #000000;               
+    letter-spacing: 1px;          
+    font-weight: bold;
+}
+
+.submit-btn {
+    margin-top: 20px; 
+    padding: 12px 12px;
+    font-size: 18px;
+    background-color: #2a591f; 
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 70%; 
+    transition: background-color 0.3s ease;
+    position: relative; 
+    top: 65px; 
+    margin-left: 15%; 
+}
+
+.submit-btn:hover {
+    background-color: #85b376; 
+}
+
+/* Ajuste para asegurar que el texto no quede detrás del botón */
+.register-text {
+    text-align: center;
+    margin-top: 100px; /* Espacio entre el botón y el texto */
+    font-size: 16px;
+    color: #000000;
+}
+
+.register-link {
+    color: #00c853;
+    text-decoration: none;
+}
+
+.register-link:hover {
+    text-decoration: underline;
+}

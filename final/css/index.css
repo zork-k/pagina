@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fondo degradado */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #118a4d, #16191a);
+    color: #fff;
+    line-height: 1.6;
+}
+
+/* Header */
+.header {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 20px 0;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.logo {
+    width: 150px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+}
+
+.navbar li {
+    margin-left: 20px;
+}
+
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+/* Hero section */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.btn-main {
+    background-color: #0d7e38;
+    color: #2d3436;
+    padding: 12px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 1.1rem;
+}
+
+.btn-main:hover {
+    background-color: #62d384;
+}
+
+/* Categorías */
+.categories {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.categories h2 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+}
+
+.categories-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.category {
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 30px;
+    border-radius: 10px;
+    width: 30%;
+    transition: transform 0.3s ease;
+}
+
+.category:hover {
+    transform: translateY(-10px);
+}
+
+.category h3 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.category p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.btn-category {
+    background-color: #14a343;
+    color: #2d3436;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.btn-category:hover {
+    background-color: #42b886;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.footer-content p {
+    font-size: 1rem;
+    color: #ccc;
+}
+
+/* Top navbar (menú de enlaces rápidos) */
+.top-navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.top-navbar li {
+    margin: 0;
+}
+
+.top-navbar a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.top-navbar a:hover {
+    color: #62d384;
+}
+
+
+
+
+
+
+
+
+
+.social-icon {
+    width: 28px;   /* ancho fijo */
+    height: 28px;  /* alto fijo */
+    object-fit: contain; /* ajusta la imagen sin deformarla */
+    margin: 0 8px;
+    vertical-align: middle;
+    transition: transform 0.3s ease;
+}
+
+.social-icon:hover {
+    transform: scale(1.2);
+}
+
+
